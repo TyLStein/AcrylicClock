@@ -30,9 +30,10 @@ Basic block diagram, might be slightly off but displays general way it would be.
 | LED strip | 1 | $9.99 | [Link](https://www.amazon.com/LOAMLIN-Individually-Addressable-144Pixels-Waterproof/dp/B0BDS7NHQM/ref=sr_1_5_sspa?keywords=WS2812B%2B(NeoPixel)%2BAddressable%2BRGB%2BLED%2BStrip&sr=8-5-spons&sp_csd=d2lkZ2V0TmFtZT1zcF9hdGY&psc=1) |
 | Weld on 4 acrylic cement | 1 | $12.84 | [Link](https://www.usplastic.com/catalog/item.aspx?itemid=165510&v1=&v7=&gad_source=4&gad_campaignid=20769509676&gbraid=0AAAAAD_wVCY9t2peMJkRA-mYLBI1kizgC) |
 | Voltage booster/charger | 1 | $14.95 | [Link](https://www.adafruit.com/product/2030) |
+| Battery percent reader | 1 | $5.95 | [Link](https://www.adafruit.com/product/5580) |
 | PCB | 1 | ≈$30.00 | TBD |
 
-**Estimated Total Cost:** $121.15
+**Estimated Total Cost:** $127.10
 
 ## Timeline and Milestones
 
