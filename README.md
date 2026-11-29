@@ -41,7 +41,7 @@ Outline the major stages of the project and update them as work progresses.
 
 | Milestone | Target Date | Status |
 |---|---|---|
-| Ordering parts/creating initial breadboard design | Nov 28, 2026 | Not Started |
+| Ordering parts/creating initial breadboard design | Nov 28, 2026 | Completed|
 | Initial design with all parts | Jan 28, 2027 | Not Started |
 | PCB design/order | Feb 10, 2027 | Not Started |
 | 3D Print inside design | Mar 10, 2027 | Not Started |
